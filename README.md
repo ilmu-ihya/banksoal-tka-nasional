@@ -7,6 +7,14 @@ Arsip file HTML Bank Soal Tes Kemampuan Akademik (TKA) Nasional Tahun Ajaran 202
 Seluruh file soal dalam repositori ini diambil langsung dari:
 - [https://tka.kemendikdasmen.go.id/hasiltka/daya-serap](https://tka.kemendikdasmen.go.id/hasiltka/daya-serap)
 
+## Cara Download
+
+1. Klik tombol hijau **`<> Code`** di bagian kanan atas halaman repositori.
+2. Pilih **`Download ZIP`**.
+3. Setelah selesai di-download, ekstrak file ZIP tersebut lalu buka file `.html` di dalam folder `TA2526/` menggunakan browser (Chrome, Edge, Firefox, dll.).
+
+![Cara Download ZIP dari GitHub](assets/cara-download.png)
+
 ## Daftar File (`TA2526/`)
 
 - `SD Bahasa Indonesia.html`
